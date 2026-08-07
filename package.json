@@ -1,0 +1,24 @@
+{
+  "name": "hospital-queue-ai-predictor",
+  "version": "1.0.0",
+  "description": "Hospital Queue Management System with AI Wait Time Predictor (Linear Regression) for School Projects and Replit",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "hospital-queue",
+    "wait-time-prediction",
+    "linear-regression",
+    "machine-learning",
+    "replit",
+    "school-project"
+  ],
+  "author": "Hospital AI Project Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5"
+  }
+}
